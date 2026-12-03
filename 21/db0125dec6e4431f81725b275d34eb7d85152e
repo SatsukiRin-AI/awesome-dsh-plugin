@@ -1,0 +1,14 @@
+data/plugins/SatsukiRin-AI__dsh-directory-access.yml
+  h_92a0703ce54127 5-6
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "5.30.12",
+  "base_commit_sha": "21db0125dec6e4431f81725b275d34eb7d85152e",
+  "prompts": {},
+  "humans": {
+    "h_92a0703ce54127": {
+      "author": "Satsukirin <1173386218@qq.com>"
+    }
+  }
+}
